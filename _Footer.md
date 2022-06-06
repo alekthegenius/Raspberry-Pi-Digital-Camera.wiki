@@ -1,1 +1,1 @@
-Copyright 2022 Alek
+2022 alekthegenius
